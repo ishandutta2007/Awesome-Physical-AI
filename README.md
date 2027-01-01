@@ -46,6 +46,9 @@ Closed-source platforms offer specialized, high-performance, and integrated solu
 5.  **Wayve**: A closed-source, end-to-end AI platform for autonomous driving, focusing on "embodied AI" that learns from real-world driving data.
     *   Platform: [Wayve](https://wayve.ai/) 🚘
 
+6.  **BotsTest AI Lab**: Free zero-install browser 3D robotics and physical-AI simulation workbench running MuJoCo 4.2.0 WASM and Rapier3D across 74 official robot models, 35 scenes, and 41 tiered tasks.
+    *   Platform: [BotsTest AI Lab](https://ai.botstest.com/) 🌐
+
 ## 📊 Summary Table
 
 | Framework | Type | Focus | GitHub Repo / Platform |
